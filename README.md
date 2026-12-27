@@ -51,3 +51,7 @@ The snippet above is simple to copy. Before you ship to prod, complete these **r
 
 **Fintech Invoice PDF Email: PDF**
 - **Fintech Invoice PDF Email:** Generation draws on your credit balance. Large or complex documents consume more, so monitor ``GET /v1/account/usage``.
+
+## Further reading
+
+- [Convert PDF Format for Invoice Workflows and Verify Each Customer Artifact](docs/convert-pdf-format-for-invoice-workflows-and-veri-1tvyit.md)
